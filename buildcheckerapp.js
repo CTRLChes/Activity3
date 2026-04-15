@@ -1,0 +1,29 @@
+// let truthyOrFalsy = true;
+// console.log(Boolean(truthyOrFalsy)); // true
+// truthyOrFalsy = "freeCodeCamp";      // still true
+// truthyOrFalsy = "";                  // now false because it's an empty string
+
+
+let hasDeveloperJob = true;
+
+
+if (hasDeveloperJob) {
+  console.log("Timmy is employed as a developer.");
+}
+
+
+let isTimmyAGamer = false;
+
+
+if (isTimmyAGamer) {
+  console.log("Timmy loves to play World of Warcraft.");
+}
+
+
+let timmyAge = 14; 
+
+if (timmyAge >= 16) {
+  console.log("Timmy is old enough to drive.");
+} else {
+  console.log("Timmy is not old enough to drive.");
+}
